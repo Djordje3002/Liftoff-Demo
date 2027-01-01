@@ -10,7 +10,7 @@ A 27-second flight from the integration hall to low orbit. Follow the transporte
 
 [Open index.html on GitHub](./index.html), click **Download raw file**, then double-click the downloaded file in Finder. Use a browser with WebGL 2 and hardware acceleration enabled. The entire experience runs offline, including the font and the renderer.
 
-Open **Flight plan** to choose Aurora, Cirrus or Kepler. Select **Launch mission** and follow the countdown. Switch between aerial and tracking views as the rocket ascends. In orbit, drag to look around the satellite as its solar panels open.
+Open **Flight plan** to choose Aurora, Cirrus or Kepler. Select **Launch mission** and follow the countdown. Switch between aerial and tracking views as the rocket ascends. Switch between aerial and tracking views as the rocket ascends. In orbit, drag to look around the satellite as its solar panels open.
 
 ## Camera and controls
 
